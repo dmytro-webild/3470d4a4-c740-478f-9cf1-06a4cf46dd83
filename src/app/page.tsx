@@ -67,12 +67,12 @@ export default function LandingPage() {
       carouselItems={[
         {
           id: "1",
-          imageSrc: "http://img.b2bpic.net/free-photo/attractive-young-woman-uses-smartphone-christmas-online-shopping_169016-16942.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/attractive-young-woman-uses-smartphone-christmas-online-shopping_169016-16942.jpg?_wi=1",
           imageAlt: "Restaurant Terrace",
         },
         {
           id: "2",
-          imageSrc: "http://img.b2bpic.net/free-photo/caucasian-traditional-food-khinkali-dushbere-gurze-served-with-turshu_114579-741.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/caucasian-traditional-food-khinkali-dushbere-gurze-served-with-turshu_114579-741.jpg?_wi=1",
           imageAlt: "Traditional Khinkali",
         },
         {
@@ -127,7 +127,7 @@ export default function LandingPage() {
           title: "Authentic Cuisine",
           subtitle: "Local ingredients",
           description: "Handmade khinkali and traditional Georgian specialties.",
-          imageSrc: "http://img.b2bpic.net/free-photo/attractive-young-woman-uses-smartphone-christmas-online-shopping_169016-16942.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/attractive-young-woman-uses-smartphone-christmas-online-shopping_169016-16942.jpg?_wi=2",
           imageAlt: "Rustic patio with deck furniture and vegetation",
         },
         {
@@ -135,7 +135,7 @@ export default function LandingPage() {
           title: "Old Tbilisi Charm",
           subtitle: "Great for groups",
           description: "Live music and carefully selected local wines for every occasion.",
-          imageSrc: "http://img.b2bpic.net/free-photo/caucasian-traditional-food-khinkali-dushbere-gurze-served-with-turshu_114579-741.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/caucasian-traditional-food-khinkali-dushbere-gurze-served-with-turshu_114579-741.jpg?_wi=2",
           imageAlt: "Rustic patio with deck furniture and vegetation",
         },
       ]}
